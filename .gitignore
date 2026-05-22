@@ -33,3 +33,7 @@ coverage/
 
 # Ignore local data
 *.local
+
+.env
+
+backend/.env
